@@ -2,10 +2,10 @@
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F06/1.11.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F06/1.12.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F06/1.11.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F06/1.12.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -4319,7 +4319,6 @@
          <enumeration value="8194"/>
          <enumeration value="8195"/>
          <enumeration value="8196"/>
-         <enumeration value="8200"/>
          <enumeration value="8200"/>
          <enumeration value="8201"/>
          <enumeration value="8202"/>
@@ -8971,7 +8970,6 @@
          <enumeration value="Királyszentistván"/>
          <enumeration value="Litér"/>
          <enumeration value="Veszprém"/>
-         <enumeration value="Nagyvázsony"/>
          <enumeration value="Veszprém"/>
          <enumeration value="Veszprém"/>
          <enumeration value="Veszprém"/>
@@ -10944,20 +10942,6 @@
          <documentation>A beadvány szöveges megfogalmazása</documentation>
       </annotation>
       <all>
-         <element name="Field_0BXXXXB004A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (01_lapszam)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="3"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0BXXXXC001A"
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
@@ -10979,20 +10963,6 @@
          <documentation>Ellenőrzésben érintett fémkereskedők/koncesszori fémkereskedők</documentation>
       </annotation>
       <all>
-         <element name="Field_0CXXXXB00503A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (02_lapszam)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="3"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0CXXXXC00504A"
                   minOccurs="0"
                   meta:metaType="FieldMetaType">

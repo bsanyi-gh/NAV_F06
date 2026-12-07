@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_F06" info="Egyéb fémkereskedelmi szakterületi bejelentések, kérelmek" mainDocumentId="NAV_F06" major="1" minor="11" mukodesiMod="NORMAL" name="NAV_F06" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Egyéb fémkereskedelmi szakterületi bejelentések, kérelmek" webName="NAV_F06" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_F06" info="Egyéb fémkereskedelmi szakterületi bejelentések, kérelmek" mainDocumentId="NAV_F06" major="1" minor="12" mukodesiMod="NORMAL" name="NAV_F06" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Egyéb fémkereskedelmi szakterületi bejelentések, kérelmek" webName="NAV_F06" webOnell="false">
     <Form id="NAV_F06" name="NAV_F06" webDefaultLength="4" webInfo="Egyéb fémkereskedelmi szakterületi bejelentések, kérelmek" webName="NAV_F06">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -51,7 +51,7 @@
                         <Field id="0A0001F006A" label="Neve:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nev" webLength="12" wId="FG1_G2_I1_IG1_F1" calculated="false" default="false" help="D_38175.html" irids="8" maxLength="80" metaType="1"/>
                     </Layout>
                     <Layout fixGrid="false" grid="2" type="INLINE_GROUP">
-                        <Field id="120022" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="Székhelye, lakóhelye" type="SEPARATOR" webLength="2" calculated="false" default="false" irids="0" metaType="0"/>
+                        <Field id="120022" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="Székhelye, lakóhelye" style="" type="SEPARATOR" webLength="2" calculated="false" default="false" irids="0" metaType="0"/>
                     </Layout>
                 </Layout>
             </Layout>
@@ -126,7 +126,7 @@
                         <Field id="0A0001G003A" label="Csatolmány:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="csatszam" webLength="1" wId="FG2_G1_I1_IG5_F1" calculated="false" default="false" help="D_38208.html" irids="3" mask="####" maxLength="4" metaType="2"/>
                     </Layout>
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
-                        <Field id="120021" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="db" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                        <Field id="120021" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="db" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
                     </Layout>
                 </Layout>
             </Layout>
@@ -195,10 +195,10 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120016" chainView="VERTICAL" defaultGroup="true" index="4" maxCount="999" nextId="120018" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120018" name="A beadvány szöveges megfogalmazása" wId="FG5">
+        <FieldGroup chainId="120016" chainView="HORIZONTAL" defaultGroup="true" index="4" maxCount="999" nextId="120018" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120018" name="A beadvány szöveges megfogalmazása" wId="FG5">
             <Fid>0BXXXXB004A</Fid>
             <Fid>0BXXXXC001A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG5_G1">
                 <Layout type="INLINE" wId="FG5_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG1">
@@ -210,7 +210,7 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120034" chainView="VERTICAL" defaultGroup="false" index="5" maxCount="999" nextId="120024" toggleSwitch="false" type="DYNAMIC" visualType="open" webHelp="G_120024.html" fgroupType="NORMAL" id="120024" name="Ellenőrzésben érintett fémkereskedők/koncesszori fémkereskedők" wId="FG6">
+        <FieldGroup chainId="120034" chainView="HORIZONTAL" defaultGroup="false" index="5" maxCount="999" nextId="120024" toggleSwitch="false" type="DYNAMIC" visualType="open" webHelp="G_120024.html" fgroupType="NORMAL" id="120024" name="Ellenőrzésben érintett fémkereskedők/koncesszori fémkereskedők" wId="FG6">
             <Fid>0CXXXXB00503A</Fid>
             <Fid>0CXXXXC00504A</Fid>
             <Fid>0CXXXXC00505A</Fid>
@@ -223,7 +223,7 @@
             <Fid>0CXXXXC00506A</Fid>
             <Fid>0CXXXXC00516A</Fid>
             <Fid>0CXXXXC00518A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout grid="2" longLabel="false" type="VERTICAL" wId="FG6_V1">
                 <Field id="0CXXXXB00503A" label="Lapszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="02_lapszam" webLength="2" wId="FG6_V1_F1" calculated="true" default="false" irids="3" mask="###" maxLength="3" metaType="2"/>
             </Layout>
@@ -3679,7 +3679,6 @@
             <Value>Királyszentistván;8195</Value>
             <Value>Litér;8196</Value>
             <Value>Veszprém;8200</Value>
-            <Value>Nagyvázsony;8200</Value>
             <Value>Veszprém;8201</Value>
             <Value>Veszprém;8202</Value>
             <Value>Veszprém;8204</Value>
@@ -4995,31 +4994,32 @@
                 <TileMenuItem id="120023"/>
             </TileMenus>
         </Menu>
-        <Message id="1" msgLevel="fatalerror">
+        <Message id="1" msgLevel="warning">
+            <CalcId>107</CalcId>
+            <CalcId>87</CalcId>
+            <Msg>Az Ellenőrzésben érintett fémkereskedők/koncesszori fémkereskedők mezőcsoport csak akkor tölthető ki, ha a Bejelentés/kérelem jogcíme mezőben  a 16=Koncessziós társaság fémkereskedelmi ellenőrzés lefolytatására irányuló kérelme (Fémtv. 11.§ (1a) bek.) került kiválasztásra.  (Hibakód=&lt;M045&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
             <CalcId>2</CalcId>
             <Msg>[Azonosító adatok/Bejelentő adatai] Az gazdasági társaság (beleértve az egyéni vállalkozót is) bejelentő  esetbében az adószám mezőt kötelező kitölteni, míg természetes személy esetében az  adóazonosító jel mező kitöltése kötelező!   (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
-        <Message id="2" msgLevel="fatalerror">
+        <Message id="3" msgLevel="fatalerror">
             <CalcId>90</CalcId>
             <Msg>A Bejelentés/kérelem jogcíme rovatban a 16. jogcím került kijelölésre, ezért az 1-es sorszámú 02-es Pótlap kitöltése kötelező! (Hibakód=&lt;M062&gt;)</Msg>
         </Message>
-        <Message id="3" msgLevel="fatalerror">
+        <Message id="4" msgLevel="fatalerror">
             <CalcId>95</CalcId>
             <Msg>A 02-es Pótlapon az Ellenőrzéssel érintett telephely címe mezőt kötelező kitölteni!  (Hibakód=&lt;M050&gt;)</Msg>
         </Message>
-        <Message id="4" msgLevel="fatalerror">
+        <Message id="5" msgLevel="fatalerror">
             <CalcId>105</CalcId>
             <Msg>A Bejelentés/kérelem jogcíme rovatban nem a 16. jogcím került kijelölésre, ezért az Ellenőrizéssel érintett telephely címe mező nem tölthető ki! (Hibakód=&lt;M057&gt;)</Msg>
         </Message>
-        <Message id="5" msgLevel="error">
+        <Message id="6" msgLevel="error">
             <CalcId>100001</CalcId>
             <CalcId>100002</CalcId>
             <CalcId>100003</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
-        </Message>
-        <Message id="6" msgLevel="warning">
-            <CalcId>87</CalcId>
-            <Msg>(Hibakód=&lt;m006&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
             <CalcId>35</CalcId>
